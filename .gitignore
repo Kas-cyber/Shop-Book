@@ -1,0 +1,37 @@
+# Flutter / Dart build output
+.dart_tool/
+.flutter-plugins-dependencies
+build/
+.pub-cache/
+.pub/
+coverage/
+doc/api/
+app.*.symbols
+app.*.map.json
+
+# Android
+android/.gradle/
+android/captures/
+android/local.properties
+android/key.properties
+android/app/debug
+android/app/profile
+android/app/release
+*.jks
+*.keystore
+
+# iOS / macOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/ephemeral/
+ios/**/xcuserdata/
+.DS_Store
+
+# Editors
+.idea/
+*.iml
+.vscode/
+
+# Never commit real shop data
+shop-book-backup-*.json
+*.log

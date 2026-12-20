@@ -1,0 +1,12 @@
+<!-- Open ios/Runner/Info.plist and paste these lines inside the main <dict>
+     (just before the final </dict>). Keep the text; Apple shows it to the user. -->
+
+<key>NSCameraUsageDescription</key>
+<string>Shop Book uses the camera to scan the codes when copying your records from another phone.</string>
+<key>NSFaceIDUsageDescription</key>
+<string>Shop Book uses Face ID so that only the owner can open the owner view.</string>
+<key>NSPhotoLibraryUsageDescription</key>
+<string>Shop Book does not use your photos. This note is required by the QR scanner.</string>
+
+<!-- Optional: the name under the icon. Find the existing CFBundleDisplayName
+     key and set its string to Shop Book. -->
